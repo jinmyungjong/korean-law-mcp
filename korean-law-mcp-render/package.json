@@ -1,0 +1,19 @@
+{
+  "name": "korean-law-mcp-render",
+  "version": "3.0.0",
+  "description": "한국 법령 검색 MCP 서버 - Render 배포용",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
